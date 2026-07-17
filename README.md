@@ -126,5 +126,4 @@ Rscript 07_downsampling.R train_example.txt test_example.txt stroke downsample_e
 
 ## License
 
-Released for academic and non-commercial use in support of the associated
-publication.
+This project is released under the MIT License (see the LICENSE file).
