@@ -104,8 +104,11 @@ predictCCP <- function(X_train, y_train, X_test, y_test) {
 }
 
 # -----------------------------------------------------------------------------
-# LR-SP baseline: elastic-net logistic regression on the same predictors,
-# with class weights to handle imbalance. Returns predicted probabilities.
+# LR-SP baseline, step 1 of 2: fit the elastic-net logistic model on the same
+# predictors as MCCP (with class weights for imbalance) and return the
+# out-of-sample predicted probabilities. The stratification step (selecting the
+# top/bottom tails at coverage matched to MCCP) is applied later, in
+# 02_performance.R -- hence "LR" here, "LR-SP" once stratification is applied.
 # -----------------------------------------------------------------------------
 predictLR <- function(X_train, y_train, X_test, y_test) {
 
